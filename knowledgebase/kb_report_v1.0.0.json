@@ -1,0 +1,147 @@
+{
+ "raw_records": 70091,
+ "sources": [
+  "baccin2019",
+  "cellcall",
+  "cellchatdb",
+  "cellinker",
+  "cellphonedb",
+  "celltalkdb",
+  "connectomedb2020",
+  "cytotalk",
+  "domino",
+  "embrace",
+  "guide2pharma",
+  "hpmr",
+  "icellnet",
+  "italk",
+  "kegg",
+  "kirouac2010",
+  "lrdb",
+  "natmi",
+  "nichenet_ppi_predicted",
+  "nichenet_v2_nichenet_verschueren",
+  "nichenet_v2_omnipath",
+  "ramilowski2015",
+  "rnamagnet",
+  "scconnect",
+  "singlecellsignalr"
+ ],
+ "n_sources": 25,
+ "n_curated_source_names": 24,
+ "complex_level_pairs": 18906,
+ "curated_pairs": 9456,
+ "predicted_only_pairs": 9450,
+ "curated_ge2_sources": 6011,
+ "complexes": 1247,
+ "reverse_also_listed": 1450,
+ "liana_consensus_pairs": 4624,
+ "consensus_in_kb": 4611,
+ "curated_not_in_consensus": 4845,
+ "genelevel_pairs": 17852,
+ "ligand_genes": 1823,
+ "receptor_genes": 1681,
+ "unmapped_symbols": 391,
+ "unmapped_top": [
+  [
+   "ITGA2&ITGB1",
+   82
+  ],
+  [
+   "ITGA1&ITGB1",
+   78
+  ],
+  [
+   "ITGA11&ITGB1",
+   64
+  ],
+  [
+   "ITGA10&ITGB1",
+   63
+  ],
+  [
+   "IFNAR1&IFNAR2",
+   62
+  ],
+  [
+   "ITGAV&ITGB3",
+   54
+  ],
+  [
+   "ITGA3&ITGB1",
+   45
+  ],
+  [
+   "ITGA9&ITGB1",
+   42
+  ],
+  [
+   "FZD9&LRP6",
+   34
+  ],
+  [
+   "FZD9&LRP5",
+   34
+  ],
+  [
+   "FZD10&LRP6",
+   33
+  ],
+  [
+   "FZD10&LRP5",
+   33
+  ],
+  [
+   "FZD2&LRP6",
+   33
+  ],
+  [
+   "FZD2&LRP5",
+   33
+  ],
+  [
+   "FZD5&LRP6",
+   33
+  ],
+  [
+   "FZD5&LRP5",
+   33
+  ],
+  [
+   "FZD3&LRP6",
+   33
+  ],
+  [
+   "FZD3&LRP5",
+   33
+  ],
+  [
+   "FZD1&LRP6",
+   33
+  ],
+  [
+   "FZD1&LRP5",
+   33
+  ],
+  [
+   "FZD6&LRP6",
+   33
+  ],
+  [
+   "FZD6&LRP5",
+   33
+  ],
+  [
+   "FZD7&LRP6",
+   33
+  ],
+  [
+   "FZD7&LRP5",
+   33
+  ],
+  [
+   "FZD8&LRP6",
+   33
+  ]
+ ]
+}

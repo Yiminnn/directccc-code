@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use DirectCCC, please cite the software and the accompanying article."
+title: "DirectCCC: directional ligand-receptor association for single-cell spatial transcriptomics"
+type: software
+version: 1.3.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/Yiminnn/directccc-code"
+authors:
+  - family-names: Liu
+    given-names: Yimin
+    affiliation: "Department of Biomedical Informatics, College of Medicine, The Ohio State University"
+  - family-names: Cheng
+    given-names: Lijun
+    affiliation: "Department of Biomedical Informatics, College of Medicine, The Ohio State University"
+  - family-names: Li
+    given-names: Lang
+    affiliation: "Department of Biomedical Informatics, College of Medicine, The Ohio State University"
+keywords:
+  - cell-cell communication
+  - spatial transcriptomics
+  - ligand-receptor
+  - benchmark

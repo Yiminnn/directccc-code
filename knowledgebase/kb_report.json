@@ -1,0 +1,147 @@
+{
+ "raw_records": 70091,
+ "sources": [
+  "baccin2019",
+  "cellcall",
+  "cellchatdb",
+  "cellinker",
+  "cellphonedb",
+  "celltalkdb",
+  "connectomedb2020",
+  "cytotalk",
+  "domino",
+  "embrace",
+  "guide2pharma",
+  "hpmr",
+  "icellnet",
+  "italk",
+  "kegg",
+  "kirouac2010",
+  "lrdb",
+  "natmi",
+  "nichenet_ppi_predicted",
+  "nichenet_v2_nichenet_verschueren",
+  "nichenet_v2_omnipath",
+  "ramilowski2015",
+  "rnamagnet",
+  "scconnect",
+  "singlecellsignalr"
+ ],
+ "n_sources": 25,
+ "n_curated_source_names": 24,
+ "complex_level_pairs": 18956,
+ "curated_pairs": 9506,
+ "predicted_only_pairs": 9450,
+ "curated_ge2_sources": 6078,
+ "complexes": 1297,
+ "reverse_also_listed": 1470,
+ "liana_consensus_pairs": 4624,
+ "consensus_in_kb": 4611,
+ "curated_not_in_consensus": 4895,
+ "genelevel_pairs": 17875,
+ "ligand_genes": 1824,
+ "receptor_genes": 1681,
+ "unmapped_symbols": 174,
+ "unmapped_top": [
+  [
+   "H2-D1",
+   21
+  ],
+  [
+   "2",
+   14
+  ],
+  [
+   "H2-K1",
+   11
+  ],
+  [
+   "H2-Q4",
+   11
+  ],
+  [
+   "H2-Q7",
+   11
+  ],
+  [
+   "H2-Q10",
+   11
+  ],
+  [
+   "KLRA3",
+   10
+  ],
+  [
+   "KLRA4",
+   10
+  ],
+  [
+   "KLRA6",
+   10
+  ],
+  [
+   "KLRA7",
+   10
+  ],
+  [
+   "KLRA8",
+   10
+  ],
+  [
+   "CCL12",
+   9
+  ],
+  [
+   "HLAE",
+   7
+  ],
+  [
+   "KNG2",
+   7
+  ],
+  [
+   "LAM",
+   7
+  ],
+  [
+   "A",
+   7
+  ],
+  [
+   "NOTC1",
+   6
+  ],
+  [
+   "NOTC2",
+   6
+  ],
+  [
+   "NOTC4",
+   6
+  ],
+  [
+   "NOTC3",
+   6
+  ],
+  [
+   "HLAF",
+   5
+  ],
+  [
+   "SEM3A",
+   5
+  ],
+  [
+   "DCPP3",
+   5
+  ],
+  [
+   "FGF15",
+   5
+  ],
+  [
+   "KLRE1",
+   5
+  ]
+ ]
+}

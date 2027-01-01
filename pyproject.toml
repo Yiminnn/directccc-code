@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "directccc"
+dynamic = ["version"]
+description = "DirectCCC: directional ligand-receptor association for single-cell spatial transcriptomics"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Yimin Liu" }, { name = "Lijun Cheng" }, { name = "Lang Li" }]
+dependencies = ["numpy", "scipy", "pandas", "scikit-learn", "anndata"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/Yiminnn/directccc-code"
+
+[tool.setuptools.dynamic]
+version = { attr = "directccc.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["directccc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
